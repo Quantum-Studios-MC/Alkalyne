@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Alkalyne</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div id="sidebar-top">
+      <div id="brand">Alkalyne</div>
+      <div id="conn">Connected</div>
+    </div>
+    <div id="userbox">
+      <div class="avatar" id="avatar">A</div>
+      <div class="user-meta">
+        <div id="me">Not signed in</div>
+        <div id="hostinfo"></div>
+      </div>
+    </div>
+    <nav id="channels">
+      <div class="section-title">CHANNELS</div>
+      <div id="room-list"></div>
+      <div id="new-room"><input id="new-room-name" placeholder="new room" /><button id="create-room">Create</button></div>
+    </nav>
+    <nav id="directs">
+      <div class="section-title">DIRECT MESSAGES</div>
+      <div id="users-list"></div>
+    </nav>
+    <div id="sidebar-footer"> 
+      <div id="online-title">ONLINE USERS</div>
+      <div id="settings">Settings</div>
+    </div>
+  </aside>
+  <main id="main">
+    <div id="topbar">
+      <div id="room-title">Lobby</div>
+      <div id="controls">
+        <div id="search">🔍</div>
+        <div id="status-dot">●</div>
+        <button id="btn-logout">Log out</button>
+      </div>
+    </div>
+    <div id="messages"></div>
+    <div id="composer">
+      <textarea id="msg-input" rows="1" placeholder="Type a message..."></textarea>
+      <input id="file-input" type="file" />
+      <button id="send">Send</button>
+    </div>
+  </main>
+  <div id="overlay">
+    <div id="auth">
+      <h2>Sign in / Register</h2>
+      <input id="ai-name" placeholder="username" />
+      <input id="ai-pass" type="password" placeholder="password" />
+      <div class="row"><button id="signin">Sign in</button><button id="register">Register</button></div>
+    </div>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
